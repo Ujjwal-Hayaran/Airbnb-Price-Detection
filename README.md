@@ -37,7 +37,7 @@ Follow these steps to install and set up the project directly from the GitHub re
    - Navigate to the directory where you want to install the project.
    - Run the following command to clone the GitHub repository:
      ```
-     git clone https://github.com/KalyanMurapaka45/Airbnb-Price-Prediction.git
+     git clone https://github.com/Ujjwal-Hayaran/Airbnb-Pricing-and-Revenue-Analysis-using-Python.git
      ```
 
 2. **Create a Virtual Environment** (Optional but recommended)
@@ -91,10 +91,6 @@ If you prefer to use Docker, you can install and run the project using a Docker 
 
 3. **Access the Project**
    - Open a web browser or the appropriate client to access the project.
-
-## Troubleshooting
-
-- If you encounter any issues during the installation process, Contact me at ```kalyanmurapaka274@gmail.com```
 
 
 # Contributing
